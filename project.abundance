@@ -8,8 +8,8 @@
   "allAtoms": [
     {
       "atomType": "Circle",
-      "x": 0.132,
-      "y": 0.6431,
+      "x": 0.1167,
+      "y": 0.5319,
       "uniqueID": "id-12",
       "ioValues": [
         {
@@ -18,6 +18,167 @@
           "currentEquation": "1"
         }
       ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.248,
+      "y": 0.1559,
+      "uniqueID": "id-142",
+      "name": "Hole Pattern",
+      "ioValues": [
+        {
+          "name": "Outline",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Largest_Hole",
+          "ioValue": 0.625
+        },
+        {
+          "name": "Smallest_Hole",
+          "ioValue": 0.125
+        },
+        {
+          "name": "Edge_Margin",
+          "ioValue": 0.125
+        },
+        {
+          "name": "Gap_Between_Holes",
+          "ioValue": 0.3
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-144",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0176,
+          "y": 0.1065,
+          "uniqueID": "id-146",
+          "name": "Outline",
+          "type": "geometry",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0176,
+          "y": 0.1705,
+          "uniqueID": "id-149",
+          "name": "Largest_Hole",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0176,
+          "y": 0.2344,
+          "uniqueID": "id-152",
+          "name": "Smallest_Hole",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0176,
+          "y": 0.2983,
+          "uniqueID": "id-155",
+          "name": "Edge_Margin",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0176,
+          "y": 0.3622,
+          "uniqueID": "id-158",
+          "name": "Gap_Between_Holes",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Code",
+          "x": 0.1676,
+          "y": 0.5,
+          "uniqueID": "id-161",
+          "ioValues": [
+            {
+              "name": "outline",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "largest",
+              "ioValue": 0.625
+            },
+            {
+              "name": "smallest",
+              "ioValue": 0.125
+            },
+            {
+              "name": "edge",
+              "ioValue": 0.125
+            },
+            {
+              "name": "gap",
+              "ioValue": 0.3
+            },
+            {
+              "name": "symmetric",
+              "ioValue": true
+            },
+            {
+              "name": "innerRow",
+              "ioValue": false
+            }
+          ],
+          "interpreterVersion": 1,
+          "code": "/**\n * Holes that follow an outline. A row of circles hugs the edge, swelling and\n * shrinking along it, small ones fill the gaps, and an optional inner row\n * echoes the curve. Returns one 2D drawing of all the holes, in the outline's\n * units.\n */\nfunction run(\n  outline: Assembly | undefined = undefined,\n  largest: number = 0.625, // biggest hole diameter\n  smallest: number = 0.125, // smallest hole diameter\n  edge: number = 0.125, // material left between a hole and the edge\n  gap: number = 0.3, // material left between holes: larger means fewer holes\n  symmetric: boolean = true, // mirror left and right about X = 0\n  innerRow: boolean = false, // add a second row further in from the edge\n): Assembly {\n  if (!outline) throw new Error(\"Connect a 2D outline\");\n  // Read the outline's closed loops as points\n  const leaves = (a: any): any[] => Array.isArray(a.geometry) ? a.geometry.flatMap(leaves) : [a.geometry];\n  const prints = (s: any): any[] => s.innerShape ? prints(s.innerShape) : s.blueprints ? s.blueprints.flatMap(prints) : s.curves ? [s] : [];\n  const loops: number[][][] = leaves(outline).flatMap(prints).map((b: any) =>\n    b.curves.flatMap((c: any) => {\n      const u = c.firstParameter, v = c.lastParameter;\n      return [0, 0.25, 0.5, 0.75].map((t) => c.value(u + (v - u) * t));\n    }));\n  if (!loops.length) throw new Error(\"The outline must be a 2D shape\");\n\n  // Edge points in square bins, for a quick distance to the edge\n  const spacing = largest / 20, bin = largest * 0.4, reach = largest * 2.6;\n  const bins = new Map<string, number[][]>();\n  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;\n  for (const loop of loops) loop.forEach((a, i) => {\n    const b = loop[(i + 1) % loop.length];\n    const n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / spacing));\n    for (let k = 0; k < n; k++) {\n      const p = [a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n];\n      x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]);\n      y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]);\n      const key = Math.floor(p[0] / bin) + \",\" + Math.floor(p[1] / bin);\n      if (!bins.has(key)) bins.set(key, []);\n      bins.get(key)!.push(p);\n    }\n  });\n  const edgeDistance = (x: number, y: number) => {\n    let best = reach;\n    const ci = Math.floor(x / bin), cj = Math.floor(y / bin);\n    for (let r = 0; (r - 1) * bin < best; r++)\n      for (let i = -r; i <= r; i++) for (let j = -r; j <= r; j++) {\n        if (Math.max(Math.abs(i), Math.abs(j)) !== r) continue;\n        for (const p of bins.get(ci + i + \",\" + (cj + j)) ?? [])\n          best = Math.min(best, Math.hypot(p[0] - x, p[1] - y));\n      }\n    return best;\n  };\n\n  // Possible hole centers: a fine grid inside the outline\n  const step = largest / 16;\n  const cells: { x: number; y: number; d: number }[] = [];\n  for (let y = y0; y <= y1; y += step) {\n    const cross: number[] = [];\n    for (const loop of loops) loop.forEach((a, i) => {\n      const b = loop[(i + 1) % loop.length];\n      if (a[1] > y !== b[1] > y) cross.push(a[0] + ((y - a[1]) * (b[0] - a[0])) / (b[1] - a[1]));\n    });\n    for (let x = symmetric ? 0 : x0; x <= x1; x += step)\n      if (cross.filter((c) => c > x).length % 2) cells.push({ x, y, d: edgeDistance(x, y) });\n  }\n\n  const holes: { x: number; y: number; r: number }[] = [];\n  const fits = (c: { x: number; y: number; d: number }, r: number) =>\n    c.d >= r + edge &&\n    !(symmetric && c.x > 0 && c.x < r + gap / 2) &&\n    holes.every((h) => Math.hypot(h.x - c.x, h.y - c.y) >= h.r + r + gap);\n  const size = (d: number) => Math.max(smallest, Math.min(largest, Math.round(d * 16) / 16));\n\n  // A run of holes at one distance from the edge, each beside the last\n  const row = (low: number, high: number, beat: number, inset: number) => {\n    let last: any = null;\n    for (let n = 0; n < 400; n++) {\n      const swell = 0.5 + 0.5 * Math.cos((2 * Math.PI * n) / beat);\n      let placed = false;\n      for (let d = size(low + (high - low) * swell); d >= low - 1e-6 && !placed; d -= 1 / 16) {\n        let best: any = null, score = Infinity;\n        for (const c of cells) {\n          const off = Math.abs(c.d - (d / 2 + edge + inset));\n          if (off > step * 1.25 || !fits(c, d / 2)) continue;\n          const s = (last ? Math.hypot(c.x - last.x, c.y - last.y) : -c.y) + 2 * off;\n          if (s < score) { score = s; best = c; }\n        }\n        if (best && (!last || score < largest * 2 || d <= low + 1e-6)) {\n          last = { x: best.x, y: best.y, r: d / 2 };\n          holes.push(last);\n          placed = true;\n        }\n      }\n      if (!placed) break;\n    }\n  };\n  row(largest * 0.4, largest, 6, 0); // main holes along the edge\n  row(smallest, largest * 0.4, 5, 0); // small ones in the gaps\n  if (innerRow) row(smallest, largest * 0.5, 4, largest * 1.2);\n\n  const all = holes.flatMap((h) => symmetric && h.x > 1e-6 ? [h, { ...h, x: -h.x }] : [h]);\n  if (!all.length) throw new Error(\"No hole fits: use smaller holes or margins\");\n  const count: Record<string, number> = {};\n  for (const h of all) count[h.r * 2] = (count[h.r * 2] ?? 0) + 1;\n  console.log(all.length + \" holes, count by diameter: \" + JSON.stringify(count));\n\n  let drawings: any[] = all.map((h) => replicad.draw([h.x - h.r, h.y])\n    .threePointsArcTo([h.x + h.r, h.y], [h.x, h.y + h.r])\n    .threePointsArcTo([h.x - h.r, h.y], [h.x, h.y - h.r]).close());\n  while (drawings.length > 1)\n    drawings = drawings.flatMap((d, i) => i % 2 ? [] : drawings[i + 1] ? [d.fuse(drawings[i + 1])] : [d]);\n  return new Assembly({ geometry: drawings[0] });\n}\n",
+          "compiledCode": "\"use strict\";\n/**\n * Holes that follow an outline. A row of circles hugs the edge, swelling and\n * shrinking along it, small ones fill the gaps, and an optional inner row\n * echoes the curve. Returns one 2D drawing of all the holes, in the outline's\n * units.\n */\nfunction run(outline = undefined, largest = 0.625, // biggest hole diameter\nsmallest = 0.125, // smallest hole diameter\nedge = 0.125, // material left between a hole and the edge\ngap = 0.3, // material left between holes: larger means fewer holes\nsymmetric = true, // mirror left and right about X = 0\ninnerRow = false) {\n    if (!outline)\n        throw new Error(\"Connect a 2D outline\");\n    // Read the outline's closed loops as points\n    const leaves = (a) => Array.isArray(a.geometry) ? a.geometry.flatMap(leaves) : [a.geometry];\n    const prints = (s) => s.innerShape ? prints(s.innerShape) : s.blueprints ? s.blueprints.flatMap(prints) : s.curves ? [s] : [];\n    const loops = leaves(outline).flatMap(prints).map((b) => b.curves.flatMap((c) => {\n        const u = c.firstParameter, v = c.lastParameter;\n        return [0, 0.25, 0.5, 0.75].map((t) => c.value(u + (v - u) * t));\n    }));\n    if (!loops.length)\n        throw new Error(\"The outline must be a 2D shape\");\n    // Edge points in square bins, for a quick distance to the edge\n    const spacing = largest / 20, bin = largest * 0.4, reach = largest * 2.6;\n    const bins = new Map();\n    let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;\n    for (const loop of loops)\n        loop.forEach((a, i) => {\n            const b = loop[(i + 1) % loop.length];\n            const n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / spacing));\n            for (let k = 0; k < n; k++) {\n                const p = [a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n];\n                x0 = Math.min(x0, p[0]);\n                x1 = Math.max(x1, p[0]);\n                y0 = Math.min(y0, p[1]);\n                y1 = Math.max(y1, p[1]);\n                const key = Math.floor(p[0] / bin) + \",\" + Math.floor(p[1] / bin);\n                if (!bins.has(key))\n                    bins.set(key, []);\n                bins.get(key).push(p);\n            }\n        });\n    const edgeDistance = (x, y) => {\n        let best = reach;\n        const ci = Math.floor(x / bin), cj = Math.floor(y / bin);\n        for (let r = 0; (r - 1) * bin < best; r++)\n            for (let i = -r; i <= r; i++)\n                for (let j = -r; j <= r; j++) {\n                    if (Math.max(Math.abs(i), Math.abs(j)) !== r)\n                        continue;\n                    for (const p of bins.get(ci + i + \",\" + (cj + j)) ?? [])\n                        best = Math.min(best, Math.hypot(p[0] - x, p[1] - y));\n                }\n        return best;\n    };\n    // Possible hole centers: a fine grid inside the outline\n    const step = largest / 16;\n    const cells = [];\n    for (let y = y0; y <= y1; y += step) {\n        const cross = [];\n        for (const loop of loops)\n            loop.forEach((a, i) => {\n                const b = loop[(i + 1) % loop.length];\n                if (a[1] > y !== b[1] > y)\n                    cross.push(a[0] + ((y - a[1]) * (b[0] - a[0])) / (b[1] - a[1]));\n            });\n        for (let x = symmetric ? 0 : x0; x <= x1; x += step)\n            if (cross.filter((c) => c > x).length % 2)\n                cells.push({ x, y, d: edgeDistance(x, y) });\n    }\n    const holes = [];\n    const fits = (c, r) => c.d >= r + edge &&\n        !(symmetric && c.x > 0 && c.x < r + gap / 2) &&\n        holes.every((h) => Math.hypot(h.x - c.x, h.y - c.y) >= h.r + r + gap);\n    const size = (d) => Math.max(smallest, Math.min(largest, Math.round(d * 16) / 16));\n    // A run of holes at one distance from the edge, each beside the last\n    const row = (low, high, beat, inset) => {\n        let last = null;\n        for (let n = 0; n < 400; n++) {\n            const swell = 0.5 + 0.5 * Math.cos((2 * Math.PI * n) / beat);\n            let placed = false;\n            for (let d = size(low + (high - low) * swell); d >= low - 1e-6 && !placed; d -= 1 / 16) {\n                let best = null, score = Infinity;\n                for (const c of cells) {\n                    const off = Math.abs(c.d - (d / 2 + edge + inset));\n                    if (off > step * 1.25 || !fits(c, d / 2))\n                        continue;\n                    const s = (last ? Math.hypot(c.x - last.x, c.y - last.y) : -c.y) + 2 * off;\n                    if (s < score) {\n                        score = s;\n                        best = c;\n                    }\n                }\n                if (best && (!last || score < largest * 2 || d <= low + 1e-6)) {\n                    last = { x: best.x, y: best.y, r: d / 2 };\n                    holes.push(last);\n                    placed = true;\n                }\n            }\n            if (!placed)\n                break;\n        }\n    };\n    row(largest * 0.4, largest, 6, 0); // main holes along the edge\n    row(smallest, largest * 0.4, 5, 0); // small ones in the gaps\n    if (innerRow)\n        row(smallest, largest * 0.5, 4, largest * 1.2);\n    const all = holes.flatMap((h) => symmetric && h.x > 1e-6 ? [h, { ...h, x: -h.x }] : [h]);\n    if (!all.length)\n        throw new Error(\"No hole fits: use smaller holes or margins\");\n    const count = {};\n    for (const h of all)\n        count[h.r * 2] = (count[h.r * 2] ?? 0) + 1;\n    console.log(all.length + \" holes, count by diameter: \" + JSON.stringify(count));\n    let drawings = all.map((h) => replicad.draw([h.x - h.r, h.y])\n        .threePointsArcTo([h.x + h.r, h.y], [h.x, h.y + h.r])\n        .threePointsArcTo([h.x - h.r, h.y], [h.x, h.y - h.r]).close());\n    while (drawings.length > 1)\n        drawings = drawings.flatMap((d, i) => i % 2 ? [] : drawings[i + 1] ? [d.fuse(drawings[i + 1])] : [d]);\n    return new Assembly({ geometry: drawings[0] });\n}\n"
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "outline",
+          "ap1ID": "id-146",
+          "ap2ID": "id-161"
+        },
+        {
+          "ap2Name": "largest",
+          "ap1ID": "id-149",
+          "ap2ID": "id-161"
+        },
+        {
+          "ap2Name": "smallest",
+          "ap1ID": "id-152",
+          "ap2ID": "id-161"
+        },
+        {
+          "ap2Name": "edge",
+          "ap1ID": "id-155",
+          "ap2ID": "id-161"
+        },
+        {
+          "ap2Name": "gap",
+          "ap1ID": "id-158",
+          "ap2ID": "id-161"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-161",
+          "ap2ID": "id-144"
+        }
+      ],
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Difference",
@@ -32,6 +193,22 @@
         {
           "name": "remove",
           "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.368,
+      "y": 0.166,
+      "uniqueID": "id-176",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 0.125
         }
       ]
     },
@@ -69,7 +246,7 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.4513,
+      "x": 0.464,
       "y": 0.6675,
       "uniqueID": "id-24",
       "ioValues": [
@@ -86,8 +263,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.2,
-      "y": 0.7683,
+      "x": 0.2013,
+      "y": 0.6014,
       "uniqueID": "id-28",
       "ioValues": [
         {
@@ -152,8 +329,28 @@
     },
     {
       "ap2Name": "geometry",
+      "ap1ID": "id-142",
+      "ap2ID": "id-176"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-15",
+      "ap2ID": "id-2"
+    },
+    {
+      "ap2Name": "remove",
+      "ap1ID": "id-176",
+      "ap2ID": "id-15"
+    },
+    {
+      "ap2Name": "geometry",
       "ap1ID": "id-19",
       "ap2ID": "id-24"
+    },
+    {
+      "ap2Name": "Outline",
+      "ap1ID": "id-6",
+      "ap2ID": "id-142"
     },
     {
       "ap2Name": "geometry",
