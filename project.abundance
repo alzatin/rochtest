@@ -214,8 +214,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.6913,
-      "y": 0.4589,
+      "x": 0.698,
+      "y": 0.4346,
       "uniqueID": "id-181",
       "name": "Bent Plate",
       "ioValues": [
@@ -301,8 +301,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1453,
-          "y": 0.3,
+          "x": 0.1413,
+          "y": 0.2955,
           "uniqueID": "id-200",
           "name": "Middle Third",
           "ioValues": [
@@ -452,8 +452,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1453,
-          "y": 0.5,
+          "x": 0.1467,
+          "y": 0.4902,
           "uniqueID": "id-228",
           "name": "Right Wing",
           "ioValues": [
@@ -885,8 +885,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1453,
-          "y": 0.7,
+          "x": 0.178,
+          "y": 0.7301,
           "uniqueID": "id-312",
           "name": "Left Wing",
           "ioValues": [
@@ -2802,236 +2802,9 @@
           "fileTypeVersion": 1.1
         },
         {
-          "atomType": "GitHubMolecule",
-          "x": 0.5387,
-          "y": 0.8031,
-          "uniqueID": "id-712",
-          "name": "Fillet",
-          "ioValues": [
-            {
-              "name": "3D-Shape",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Fillet val",
-              "ioValue": 0.1,
-              "currentEquation": "0.1"
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-703",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.582,
-              "y": 0.6254,
-              "uniqueID": "id-704",
-              "ioValues": [
-                {
-                  "name": "shape",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "shape2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "fillet",
-                  "ioValue": 0.1
-                }
-              ],
-              "interpreterVersion": 0,
-              "code": "\n      const Inputs = [\n       {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n         {inputName: \"shape2\", type: \"geometry\", defaultValue: null},\n      {inputName: \"fillet\", type: \"number\", defaultValue: .5},\n      \n      ]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n\n      //Takes the address and gets the shape from the library\n      let importedShape = library[shape]\n      console.log(importedShape)\n      if (!importedShape){\n        importedShape =library[shape2]\n      }\n      //This makes a new copy of the shape and moves it in the X direction\n      //let filletShape = importedShape.geometry[0].clone().fillet(fillet)\n      let filletAssembly =  await Fillet(importedShape, fillet)\n\n      //Console.log works for debugging to better see what is happening under the hood\n      console.log(\"Shape:\")\n      console.log(importedShape);\n\n      //Shapes stored in the library have tags, a color, a plane, and a bill of materials like this. We don't modify them here\n      let shape1 = {\n        geometry: [filletAssembly],\n        tags: importedShape.tags,\n        color: importedShape.color,\n        plane: importedShape.plane,\n        bom: importedShape.bom\n      }\n\n    return shape1\n      "
-            },
-            {
-              "atomType": "Circle",
-              "x": 0.1963,
-              "y": 0.3825,
-              "uniqueID": "id-705",
-              "ioValues": [
-                {
-                  "name": "diameter",
-                  "ioValue": 10
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
-              "x": 0.3294,
-              "y": 0.2054,
-              "uniqueID": "id-706",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 10
-                }
-              ]
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
-              "uniqueID": "id-707",
-              "name": "3D-Shape",
-              "type": "geometry",
-              "options": []
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
-              "uniqueID": "id-708",
-              "name": "Fillet val",
-              "type": "number",
-              "options": []
-            },
-            {
-              "atomType": "Assembly",
-              "x": 0.6568,
-              "y": 0.3858,
-              "uniqueID": "id-709",
-              "ioValues": [
-                {
-                  "name": "makeDisjoint",
-                  "ioValue": true
-                },
-                {
-                  "name": "Shape 1",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape 2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Rectangle",
-              "x": 0.2068,
-              "y": 0.8097,
-              "uniqueID": "id-710",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 10
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 10
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
-              "x": 0.3521,
-              "y": 0.7885,
-              "uniqueID": "id-711",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 2
-                }
-              ]
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-704",
-              "ap2ID": "id-703"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-705",
-              "ap2ID": "id-706"
-            },
-            {
-              "ap2Name": "shape2",
-              "ap1ID": "id-706",
-              "ap2ID": "id-704"
-            },
-            {
-              "ap2Name": "Shape 1",
-              "ap1ID": "id-706",
-              "ap2ID": "id-709"
-            },
-            {
-              "ap2Name": "shape",
-              "ap1ID": "id-707",
-              "ap2ID": "id-704"
-            },
-            {
-              "ap2Name": "fillet",
-              "ap1ID": "id-708",
-              "ap2ID": "id-704"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-710",
-              "ap2ID": "id-711"
-            },
-            {
-              "ap2Name": "Shape 2",
-              "ap1ID": "id-711",
-              "ap2ID": "id-709"
-            }
-          ],
-          "parentRepo": {
-            "contentURL": "https://raw.githubusercontent.com/alzatin/Fillet/master/project.abundance?sanitize=true",
-            "dateCreated": "2025-09-11T17:53:30Z",
-            "dateModified": "2026-08-27T18:48:35Z",
-            "description": "Fillet operation: Receives a 3D shape and fillets the shape by a given value. ",
-            "forks": 0,
-            "githubMoleculesUsed": [],
-            "html_url": "https://github.com/alzatin/Fillet",
-            "lastFoundGit": "2026-12-31T18:23:39.034Z",
-            "likes": 0,
-            "owner": "alzatin",
-            "pngURL": "https://raw.githubusercontent.com/alzatin/Fillet/master/project.png?sanitize=true",
-            "privateRepo": false,
-            "pullRequests": [],
-            "ranking": 1,
-            "readme": "https://raw.githubusercontent.com/alzatin/Fillet/master/README.md?sanitize=true",
-            "searchField": "fillet alzatin fillet operation: receives a 3d shape and fillets the shape by a given value.  abundance-tool",
-            "svgURL": "https://raw.githubusercontent.com/alzatin/Fillet/master/project.svg?sanitize=true",
-            "topMoleculeID": "",
-            "topics": [
-              "abundance-tool"
-            ],
-            "userRanking": 0,
-            "userSetAsThumbnail": false,
-            "yyyy": 2025,
-            "repoName": "Fillet",
-            "isLocal": false
-          },
-          "lastReloadedFromGithubAt": 1798754452365,
-          "unitsKey": "Inches",
-          "fileTypeVersion": 1.1,
-          "scaleToProjectUnits": true
-        },
-        {
           "atomType": "Export",
           "x": 0.742,
-          "y": 0.2885,
+          "y": 0.2955,
           "uniqueID": "id-740",
           "ioValues": [
             {
@@ -3090,9 +2863,9 @@
           "ap2ID": "id-428"
         },
         {
-          "ap2Name": "3D-Shape",
-          "ap1ID": "id-419",
-          "ap2ID": "id-712"
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-428",
+          "ap2ID": "id-405"
         },
         {
           "ap2Name": "geometry",
@@ -3180,14 +2953,14 @@
       "ap2ID": "id-15"
     },
     {
-      "ap2Name": "number or geometry",
-      "ap1ID": "id-181",
-      "ap2ID": "id-2"
-    },
-    {
       "ap2Name": "geometry",
       "ap1ID": "id-19",
       "ap2ID": "id-24"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-403",
+      "ap2ID": "id-2"
     },
     {
       "ap2Name": "Outline",
