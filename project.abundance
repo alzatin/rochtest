@@ -8,8 +8,8 @@
   "allAtoms": [
     {
       "atomType": "Circle",
-      "x": 0.1167,
-      "y": 0.5319,
+      "x": 0.108,
+      "y": 0.4346,
       "uniqueID": "id-12",
       "ioValues": [
         {
@@ -1424,8 +1424,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.3453,
-      "y": 0.5875,
+      "x": 0.4213,
+      "y": 0.4207,
       "uniqueID": "id-19",
       "ioValues": [
         {
@@ -1456,8 +1456,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.464,
-      "y": 0.6675,
+      "x": 0.5293,
+      "y": 0.219,
       "uniqueID": "id-24",
       "ioValues": [
         {
@@ -1473,8 +1473,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.2013,
-      "y": 0.6014,
+      "x": 0.2087,
+      "y": 0.3511,
       "uniqueID": "id-28",
       "ioValues": [
         {
@@ -1497,9 +1497,43 @@
       ]
     },
     {
+      "atomType": "Molecule",
+      "x": 0.2493,
+      "y": 0.8343,
+      "uniqueID": "id-403",
+      "name": "Molecule",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-405",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Import",
+          "x": 0.236,
+          "y": 0.6223,
+          "uniqueID": "id-407",
+          "fileName": "outline1.svg",
+          "name": "Import",
+          "type": "SVG",
+          "SVGwidth": 10
+        }
+      ],
+      "allConnectors": [],
+      "fileTypeVersion": 1.1
+    },
+    {
       "atomType": "Import",
-      "x": 0.076,
-      "y": 0.2746,
+      "x": 0.0707,
+      "y": 0.1286,
       "uniqueID": "id-6",
       "fileName": "inkblot-3.svg",
       "name": "Import",
