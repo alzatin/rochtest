@@ -21,8 +21,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.248,
-      "y": 0.1559,
+      "x": 0.2447,
+      "y": 0.1669,
       "uniqueID": "id-142",
       "name": "Hole Pattern",
       "ioValues": [
@@ -288,8 +288,8 @@
     },
     {
       "atomType": "Import",
-      "x": 0.128,
-      "y": 0.2781,
+      "x": 0.076,
+      "y": 0.2746,
       "uniqueID": "id-6",
       "fileName": "inkblot-3.svg",
       "name": "Import",
