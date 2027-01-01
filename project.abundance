@@ -14,8 +14,7 @@
       "ioValues": [
         {
           "name": "diameter",
-          "ioValue": 1,
-          "currentEquation": "1"
+          "ioValue": 1
         }
       ]
     },
@@ -772,10 +771,6 @@
               "uniqueID": "id-293",
               "ioValues": [
                 {
-                  "name": "thickness",
-                  "ioValue": 0.125
-                },
-                {
                   "name": "wing",
                   "ioValue": "__GEOMETRY_INPUT__"
                 },
@@ -790,6 +785,10 @@
                 {
                   "name": "insideRadius",
                   "ioValue": 0.0625
+                },
+                {
+                  "name": "thickness",
+                  "ioValue": 0.125
                 }
               ],
               "interpreterVersion": 1,
@@ -1205,10 +1204,6 @@
               "uniqueID": "id-377",
               "ioValues": [
                 {
-                  "name": "thickness",
-                  "ioValue": 0.125
-                },
-                {
                   "name": "wing",
                   "ioValue": "__GEOMETRY_INPUT__"
                 },
@@ -1223,6 +1218,10 @@
                 {
                   "name": "insideRadius",
                   "ioValue": 0.0625
+                },
+                {
+                  "name": "thickness",
+                  "ioValue": 0.125
                 }
               ],
               "interpreterVersion": 1,
@@ -1483,8 +1482,7 @@
         },
         {
           "name": "xDist",
-          "ioValue": -4,
-          "currentEquation": "-4"
+          "ioValue": -4
         },
         {
           "name": "yDist",
@@ -1498,8 +1496,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2433,
-      "y": 0.8378,
+      "x": 0.258,
+      "y": 0.7266,
       "uniqueID": "id-403",
       "name": "Molecule",
       "topLevel": false,
@@ -1569,8 +1567,7 @@
             },
             {
               "name": "height",
-              "ioValue": 0.25,
-              "currentEquation": ".25"
+              "ioValue": 0.25
             }
           ]
         },
@@ -1592,8 +1589,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.6307,
-          "y": 0.5041,
+          "x": 0.6313,
+          "y": 0.518,
           "uniqueID": "id-428",
           "name": "Bent Plate",
           "ioValues": [
@@ -1619,12 +1616,22 @@
               "ioValue": 0.125
             },
             {
-              "name": "Bend_At_1",
-              "ioValue": 10
+              "name": "Angle_1",
+              "ioValue": 85,
+              "currentEquation": "85"
             }
           ],
           "topLevel": false,
           "allAtoms": [
+            {
+              "atomType": "Input",
+              "x": 0.0176,
+              "y": 0.4261,
+              "uniqueID": "id-1154",
+              "name": "Angle_1",
+              "type": "number",
+              "options": []
+            },
             {
               "atomType": "Output",
               "x": 0.98,
@@ -1649,7 +1656,7 @@
             {
               "atomType": "Input",
               "x": 0.0176,
-              "y": 0.7579,
+              "y": 0.1705,
               "uniqueID": "id-431",
               "name": "Bend_At",
               "type": "number",
@@ -1658,7 +1665,7 @@
             {
               "atomType": "Input",
               "x": 0.0176,
-              "y": 0.2344,
+              "y": 0.219,
               "uniqueID": "id-432",
               "name": "Angle",
               "type": "number",
@@ -1835,8 +1842,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.182,
-              "y": 0.5006,
+              "x": 0.1833,
+              "y": 0.4971,
               "uniqueID": "id-443",
               "name": "Right Wing",
               "ioValues": [
@@ -1846,11 +1853,11 @@
                 },
                 {
                   "name": "Bend_At",
-                  "ioValue": 10
+                  "ioValue": 1.6666666666666667
                 },
                 {
                   "name": "Angle",
-                  "ioValue": 45
+                  "ioValue": 85
                 },
                 {
                   "name": "Inside_Radius",
@@ -1933,7 +1940,7 @@
                     },
                     {
                       "name": "Bend_At",
-                      "ioValue": 10
+                      "ioValue": 1.6666666666666667
                     }
                   ],
                   "topLevel": false,
@@ -2012,7 +2019,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 30,
+                          "ioValue": 21.666666666666668,
                           "currentEquation": "Bend_At+20"
                         },
                         {
@@ -2083,7 +2090,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -10,
+                      "ioValue": -1.6666666666666667,
                       "currentEquation": "-1*Bend_At"
                     },
                     {
@@ -2113,7 +2120,7 @@
                     },
                     {
                       "name": "y-axis degrees",
-                      "ioValue": -45,
+                      "ioValue": -85,
                       "currentEquation": "-1*Angle"
                     },
                     {
@@ -2134,7 +2141,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 10,
+                      "ioValue": 1.6666666666666667,
                       "currentEquation": "Bend_At"
                     },
                     {
@@ -2160,11 +2167,11 @@
                     },
                     {
                       "name": "bendAt",
-                      "ioValue": 10
+                      "ioValue": 1.6666666666666667
                     },
                     {
                       "name": "angle",
-                      "ioValue": 45
+                      "ioValue": 85
                     },
                     {
                       "name": "insideRadius",
@@ -2719,47 +2726,43 @@
                 }
               ],
               "unionType": "Fusion"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.6397,
-              "uniqueID": "id-747",
-              "name": "Bend_At_1",
-              "type": "number",
-              "options": []
             }
           ],
           "allConnectors": [
             {
-              "ap2Name": "Flat",
-              "ap1ID": "id-430",
-              "ap2ID": "id-435"
-            },
-            {
-              "ap2Name": "Flat",
-              "ap1ID": "id-430",
-              "ap2ID": "id-443"
-            },
-            {
-              "ap2Name": "Flat",
-              "ap1ID": "id-430",
-              "ap2ID": "id-463"
-            },
-            {
-              "ap2Name": "Bend_At",
-              "ap1ID": "id-431",
-              "ap2ID": "id-435"
-            },
-            {
-              "ap2Name": "Bend_At",
-              "ap1ID": "id-431",
-              "ap2ID": "id-463"
-            },
-            {
               "ap2Name": "Angle",
-              "ap1ID": "id-432",
+              "ap1ID": "id-1154",
               "ap2ID": "id-443"
+            },
+            {
+              "ap2Name": "Flat",
+              "ap1ID": "id-430",
+              "ap2ID": "id-435"
+            },
+            {
+              "ap2Name": "Flat",
+              "ap1ID": "id-430",
+              "ap2ID": "id-443"
+            },
+            {
+              "ap2Name": "Flat",
+              "ap1ID": "id-430",
+              "ap2ID": "id-463"
+            },
+            {
+              "ap2Name": "Bend_At",
+              "ap1ID": "id-431",
+              "ap2ID": "id-435"
+            },
+            {
+              "ap2Name": "Bend_At",
+              "ap1ID": "id-431",
+              "ap2ID": "id-443"
+            },
+            {
+              "ap2Name": "Bend_At",
+              "ap1ID": "id-431",
+              "ap2ID": "id-463"
             },
             {
               "ap2Name": "Angle",
@@ -2805,19 +2808,14 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-483",
               "ap2ID": "id-429"
-            },
-            {
-              "ap2Name": "Bend_At",
-              "ap1ID": "id-747",
-              "ap2ID": "id-443"
             }
           ],
           "fileTypeVersion": 1.1
         },
         {
           "atomType": "Export",
-          "x": 0.742,
-          "y": 0.2955,
+          "x": 0.7427,
+          "y": 0.2885,
           "uniqueID": "id-740",
           "ioValues": [
             {
