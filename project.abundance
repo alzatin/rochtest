@@ -1498,8 +1498,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2413,
-      "y": 0.8413,
+      "x": 0.2433,
+      "y": 0.8378,
       "uniqueID": "id-403",
       "name": "Molecule",
       "topLevel": false,
@@ -1592,8 +1592,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.6287,
-          "y": 0.5145,
+          "x": 0.6307,
+          "y": 0.5041,
           "uniqueID": "id-428",
           "name": "Bent Plate",
           "ioValues": [
@@ -1617,6 +1617,10 @@
             {
               "name": "Thickness",
               "ioValue": 0.125
+            },
+            {
+              "name": "Bend_At_1",
+              "ioValue": 10
             }
           ],
           "topLevel": false,
@@ -1645,7 +1649,7 @@
             {
               "atomType": "Input",
               "x": 0.0176,
-              "y": 0.1705,
+              "y": 0.7579,
               "uniqueID": "id-431",
               "name": "Bend_At",
               "type": "number",
@@ -1831,8 +1835,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.1453,
-              "y": 0.5,
+              "x": 0.182,
+              "y": 0.5006,
               "uniqueID": "id-443",
               "name": "Right Wing",
               "ioValues": [
@@ -1842,7 +1846,7 @@
                 },
                 {
                   "name": "Bend_At",
-                  "ioValue": 1.6666666666666667
+                  "ioValue": 10
                 },
                 {
                   "name": "Angle",
@@ -1929,7 +1933,7 @@
                     },
                     {
                       "name": "Bend_At",
-                      "ioValue": 1.6666666666666667
+                      "ioValue": 10
                     }
                   ],
                   "topLevel": false,
@@ -2008,7 +2012,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 21.666666666666668,
+                          "ioValue": 30,
                           "currentEquation": "Bend_At+20"
                         },
                         {
@@ -2079,7 +2083,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -1.6666666666666667,
+                      "ioValue": -10,
                       "currentEquation": "-1*Bend_At"
                     },
                     {
@@ -2130,7 +2134,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1.6666666666666667,
+                      "ioValue": 10,
                       "currentEquation": "Bend_At"
                     },
                     {
@@ -2156,7 +2160,7 @@
                     },
                     {
                       "name": "bendAt",
-                      "ioValue": 1.6666666666666667
+                      "ioValue": 10
                     },
                     {
                       "name": "angle",
@@ -2715,6 +2719,15 @@
                 }
               ],
               "unionType": "Fusion"
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0176,
+              "y": 0.6397,
+              "uniqueID": "id-747",
+              "name": "Bend_At_1",
+              "type": "number",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -2737,11 +2750,6 @@
               "ap2Name": "Bend_At",
               "ap1ID": "id-431",
               "ap2ID": "id-435"
-            },
-            {
-              "ap2Name": "Bend_At",
-              "ap1ID": "id-431",
-              "ap2ID": "id-443"
             },
             {
               "ap2Name": "Bend_At",
@@ -2797,6 +2805,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-483",
               "ap2ID": "id-429"
+            },
+            {
+              "ap2Name": "Bend_At",
+              "ap1ID": "id-747",
+              "ap2ID": "id-443"
             }
           ],
           "fileTypeVersion": 1.1
