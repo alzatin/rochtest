@@ -1496,12 +1496,63 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.258,
-      "y": 0.7266,
+      "x": 0.2567,
+      "y": 0.7405,
       "uniqueID": "id-403",
       "name": "Molecule",
       "topLevel": false,
       "allAtoms": [
+        {
+          "atomType": "Part",
+          "x": 0.7367,
+          "y": 0.7335,
+          "uniqueID": "id-1160",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Made By",
+              "ioValue": "Print",
+              "currentEquation": "Print"
+            },
+            {
+              "name": "Item Name",
+              "ioValue": "Roch",
+              "currentEquation": "Roch"
+            },
+            {
+              "name": "Material",
+              "ioValue": "Aluminum",
+              "currentEquation": "Aluminum"
+            },
+            {
+              "name": "Number Needed",
+              "ioValue": 1
+            },
+            {
+              "name": "Cost (USD)",
+              "ioValue": 0
+            },
+            {
+              "name": "Source Link",
+              "ioValue": ""
+            },
+            {
+              "name": "List Even If Unused",
+              "ioValue": false
+            }
+          ],
+          "BOMitem": {
+            "BOMitemName": "Roch",
+            "numberNeeded": 1,
+            "costUSD": 0,
+            "source": "",
+            "madeBy": "Print",
+            "material": "Aluminum"
+          }
+        },
         {
           "atomType": "Output",
           "x": 0.98,
@@ -2814,8 +2865,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.7427,
-          "y": 0.2885,
+          "x": 0.7433,
+          "y": 0.2851,
           "uniqueID": "id-740",
           "ioValues": [
             {
@@ -2849,6 +2900,11 @@
       ],
       "allConnectors": [
         {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-1160",
+          "ap2ID": "id-405"
+        },
+        {
           "ap2Name": "geometry",
           "ap1ID": "id-407",
           "ap2ID": "id-409"
@@ -2874,9 +2930,9 @@
           "ap2ID": "id-428"
         },
         {
-          "ap2Name": "number or geometry",
+          "ap2Name": "geometry",
           "ap1ID": "id-428",
-          "ap2ID": "id-405"
+          "ap2ID": "id-1160"
         },
         {
           "ap2Name": "geometry",
@@ -2895,6 +2951,55 @@
       "topLevel": false,
       "allAtoms": [
         {
+          "atomType": "PickParts",
+          "x": 0.27,
+          "y": 0.2,
+          "uniqueID": "id-1170",
+          "name": "Pick Aluminum",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "madeBy": "Print",
+          "material": "Aluminum"
+        },
+        {
+          "atomType": "Export",
+          "x": 0.454,
+          "y": 0.2086,
+          "uniqueID": "id-1173",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "File Type",
+              "ioValue": "STEP",
+              "currentEquation": "STEP"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.002
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "Aluminum parts",
+              "currentEquation": "Aluminum parts"
+            }
+          ],
+          "type": null,
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "Aluminum parts"
+        },
+        {
           "atomType": "FinishedDesign",
           "x": 0.08,
           "y": 0.5,
@@ -2902,10 +3007,31 @@
           "name": "Finished Design"
         }
       ],
-      "allConnectors": [],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1170",
+          "ap2ID": "id-1173"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-425",
+          "ap2ID": "id-1170"
+        }
+      ],
       "fileTypeVersion": 1.1,
       "isFabrication": true,
-      "chains": []
+      "chains": [
+        {
+          "madeBy": "Print",
+          "material": "Aluminum",
+          "atoms": [
+            "id-1170",
+            "id-1173"
+          ],
+          "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-1170\",\"name\":\"Pick Aluminum\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Print\",\"material\":\"Aluminum\"},[\"id-1173\"],[\"id-425\"]],[{\"atomType\":\"Export\",\"uniqueID\":\"id-1173\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"File Type\",\"ioValue\":\"STEP\",\"currentEquation\":\"STEP\"},{\"name\":\"Resolution (dpi)\",\"ioValue\":96},{\"name\":\"STL Tolerance\",\"ioValue\":0.002},{\"name\":\"Part Name\",\"ioValue\":\"Aluminum parts\",\"currentEquation\":\"Aluminum parts\"}],\"type\":null,\"resolution\":96,\"importIndex\":0,\"partName\":\"Aluminum parts\"},[],[\"id-1170\"]]]"
+        }
+      ]
     },
     {
       "atomType": "Import",
