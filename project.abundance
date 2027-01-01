@@ -62,8 +62,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1065,
+          "x": 0.0165,
+          "y": 0.0997,
           "uniqueID": "id-146",
           "name": "Outline",
           "type": "geometry",
@@ -71,8 +71,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1705,
+          "x": 0.0165,
+          "y": 0.1595,
           "uniqueID": "id-149",
           "name": "Largest_Hole",
           "type": "number",
@@ -80,8 +80,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2344,
+          "x": 0.0165,
+          "y": 0.2193,
           "uniqueID": "id-152",
           "name": "Smallest_Hole",
           "type": "number",
@@ -89,8 +89,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2983,
+          "x": 0.0165,
+          "y": 0.2792,
           "uniqueID": "id-155",
           "name": "Edge_Margin",
           "type": "number",
@@ -98,8 +98,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.3622,
+          "x": 0.0165,
+          "y": 0.339,
           "uniqueID": "id-158",
           "name": "Gap_Between_Holes",
           "type": "number",
@@ -255,8 +255,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1065,
+          "x": 0.0165,
+          "y": 0.0997,
           "uniqueID": "id-185",
           "name": "Flat",
           "type": "geometry",
@@ -264,8 +264,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1705,
+          "x": 0.0165,
+          "y": 0.1595,
           "uniqueID": "id-188",
           "name": "Bend_At",
           "type": "number",
@@ -273,8 +273,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2344,
+          "x": 0.0165,
+          "y": 0.2193,
           "uniqueID": "id-191",
           "name": "Angle",
           "type": "number",
@@ -282,8 +282,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2983,
+          "x": 0.0165,
+          "y": 0.2792,
           "uniqueID": "id-194",
           "name": "Inside_Radius",
           "type": "number",
@@ -291,8 +291,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.3622,
+          "x": 0.0165,
+          "y": 0.339,
           "uniqueID": "id-197",
           "name": "Thickness",
           "type": "number",
@@ -330,8 +330,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0165,
+              "y": 0.0997,
               "uniqueID": "id-204",
               "name": "Flat",
               "type": "geometry",
@@ -339,8 +339,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0165,
+              "y": 0.1595,
               "uniqueID": "id-207",
               "name": "Bend_At",
               "type": "number",
@@ -493,8 +493,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0165,
+              "y": 0.0997,
               "uniqueID": "id-232",
               "name": "Flat",
               "type": "geometry",
@@ -502,8 +502,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0165,
+              "y": 0.1595,
               "uniqueID": "id-235",
               "name": "Bend_At",
               "type": "number",
@@ -511,8 +511,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0165,
+              "y": 0.2193,
               "uniqueID": "id-238",
               "name": "Angle",
               "type": "number",
@@ -520,8 +520,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2983,
+              "x": 0.0165,
+              "y": 0.2792,
               "uniqueID": "id-241",
               "name": "Inside_Radius",
               "type": "number",
@@ -529,8 +529,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.3622,
+              "x": 0.0165,
+              "y": 0.339,
               "uniqueID": "id-244",
               "name": "Thickness",
               "type": "number",
@@ -568,8 +568,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0165,
+                  "y": 0.0997,
                   "uniqueID": "id-251",
                   "name": "Flat",
                   "type": "geometry",
@@ -577,8 +577,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0165,
+                  "y": 0.1595,
                   "uniqueID": "id-254",
                   "name": "Bend_At",
                   "type": "number",
@@ -926,8 +926,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0165,
+              "y": 0.0997,
               "uniqueID": "id-316",
               "name": "Flat",
               "type": "geometry",
@@ -935,8 +935,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0165,
+              "y": 0.1595,
               "uniqueID": "id-319",
               "name": "Bend_At",
               "type": "number",
@@ -944,8 +944,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0165,
+              "y": 0.2193,
               "uniqueID": "id-322",
               "name": "Angle",
               "type": "number",
@@ -953,8 +953,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2983,
+              "x": 0.0165,
+              "y": 0.2792,
               "uniqueID": "id-325",
               "name": "Inside_Radius",
               "type": "number",
@@ -962,8 +962,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.3622,
+              "x": 0.0165,
+              "y": 0.339,
               "uniqueID": "id-328",
               "name": "Thickness",
               "type": "number",
@@ -1001,8 +1001,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0165,
+                  "y": 0.0997,
                   "uniqueID": "id-335",
                   "name": "Flat",
                   "type": "geometry",
@@ -1010,8 +1010,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0165,
+                  "y": 0.1595,
                   "uniqueID": "id-338",
                   "name": "Bend_At",
                   "type": "number",
@@ -1496,16 +1496,16 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2567,
-      "y": 0.7405,
+      "x": 0.2557,
+      "y": 0.7592,
       "uniqueID": "id-403",
       "name": "Molecule",
       "topLevel": false,
       "allAtoms": [
         {
           "atomType": "Part",
-          "x": 0.7367,
-          "y": 0.7335,
+          "x": 0.7362,
+          "y": 0.733,
           "uniqueID": "id-1160",
           "ioValues": [
             {
@@ -1552,6 +1552,735 @@
             "madeBy": "Print",
             "material": "Aluminum"
           }
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.3247,
+          "y": 0.5284,
+          "uniqueID": "id-1717",
+          "name": "Flat Pattern",
+          "ioValues": [
+            {
+              "name": "Outline",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Holes",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Bend_At",
+              "ioValue": 1.6666666666666667
+            },
+            {
+              "name": "Left_Angle",
+              "ioValue": 45
+            },
+            {
+              "name": "Right_Angle",
+              "ioValue": 85
+            },
+            {
+              "name": "Inside_Radius",
+              "ioValue": 0.0625
+            },
+            {
+              "name": "Thickness",
+              "ioValue": 0.125
+            },
+            {
+              "name": "K_Factor",
+              "ioValue": 0.4
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.6848,
+              "uniqueID": "id-1719",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0165,
+              "y": 0.0997,
+              "uniqueID": "id-1721",
+              "name": "Outline",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0165,
+              "y": 0.1595,
+              "uniqueID": "id-1724",
+              "name": "Holes",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0165,
+              "y": 0.2193,
+              "uniqueID": "id-1727",
+              "name": "Bend_At",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0165,
+              "y": 0.2792,
+              "uniqueID": "id-1730",
+              "name": "Left_Angle",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0165,
+              "y": 0.339,
+              "uniqueID": "id-1733",
+              "name": "Right_Angle",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0165,
+              "y": 0.3988,
+              "uniqueID": "id-1736",
+              "name": "Inside_Radius",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0165,
+              "y": 0.4586,
+              "uniqueID": "id-1739",
+              "name": "Thickness",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0165,
+              "y": 0.5184,
+              "uniqueID": "id-1742",
+              "name": "K_Factor",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.1447,
+              "y": 0.2529,
+              "uniqueID": "id-1761",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.4231,
+              "y": 0.5848,
+              "uniqueID": "id-1884",
+              "name": "Left Bend",
+              "ioValues": [
+                {
+                  "name": "Art",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Line_X",
+                  "ioValue": -1.7108453133072918,
+                  "currentEquation": "-1*(Bend_At+Left_Angle*3.14159265/360*(Inside_Radius+K_Factor*Thickness))"
+                },
+                {
+                  "name": "Angle",
+                  "ioValue": 45
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-1886",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0165,
+                  "y": 0.0997,
+                  "uniqueID": "id-1888",
+                  "name": "Art",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0165,
+                  "y": 0.1595,
+                  "uniqueID": "id-1891",
+                  "name": "Line_X",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0165,
+                  "y": 0.2193,
+                  "uniqueID": "id-1894",
+                  "name": "Angle",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.6373,
+                  "y": 0.4,
+                  "uniqueID": "id-1897",
+                  "ioValues": [
+                    {
+                      "name": "art",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x",
+                      "ioValue": -1.7108453133072918
+                    },
+                    {
+                      "name": "inset",
+                      "ioValue": 0.02
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "/** A bend line: a single stroke on each place the artwork has material at x. */\nfunction run(\n  art: Assembly | undefined = undefined, // flat artwork with its holes\n  x: number = 1.7, // where the bend line sits\n  inset: number = 0.02, // gap between the line's ends and the cut edge\n): Assembly {\n  if (!art) throw new Error(\"Connect the artwork\");\n  const leaves = (a: any): any[] => Array.isArray(a.geometry) ? a.geometry.flatMap(leaves) : [a.geometry];\n  const shapes = (s: any): any[] => s && s.blueprints && !(s instanceof replicad.CompoundBlueprint) ? s.blueprints.flatMap(shapes) : s ? [s] : [];\n  const e = 0.0005;\n  const probe = replicad.draw([x - e, -30]).lineTo([x + e, -30]).lineTo([x + e, 30]).lineTo([x - e, 30]).close();\n  const lines: any[] = [];\n  for (const d of leaves(art)) {\n    for (const s of shapes((d.intersect(probe) as any).innerShape)) {\n      const [[, y0], [, y1]] = s.boundingBox.bounds;\n      console.log(\"line at x \" + x.toFixed(4) + \" from y \" + y0.toFixed(3) + \" to \" + y1.toFixed(3));\n      if (y1 - y0 < 3 * inset) continue;\n      lines.push(new Assembly({ geometry: replicad.draw([x, y0 + inset]).lineTo([x, y1 - inset]).done() }));\n    }\n  }\n  if (!lines.length) throw new Error(\"The bend line doesn't cross the artwork\");\n  return new Assembly({ geometry: lines });\n}\n",
+                  "compiledCode": "\"use strict\";\n/** A bend line: a single stroke on each place the artwork has material at x. */\nfunction run(art = undefined, // flat artwork with its holes\nx = 1.7, // where the bend line sits\ninset = 0.02) {\n    if (!art)\n        throw new Error(\"Connect the artwork\");\n    const leaves = (a) => Array.isArray(a.geometry) ? a.geometry.flatMap(leaves) : [a.geometry];\n    const shapes = (s) => s && s.blueprints && !(s instanceof replicad.CompoundBlueprint) ? s.blueprints.flatMap(shapes) : s ? [s] : [];\n    const e = 0.0005;\n    const probe = replicad.draw([x - e, -30]).lineTo([x + e, -30]).lineTo([x + e, 30]).lineTo([x - e, 30]).close();\n    const lines = [];\n    for (const d of leaves(art)) {\n        for (const s of shapes(d.intersect(probe).innerShape)) {\n            const [[, y0], [, y1]] = s.boundingBox.bounds;\n            console.log(\"line at x \" + x.toFixed(4) + \" from y \" + y0.toFixed(3) + \" to \" + y1.toFixed(3));\n            if (y1 - y0 < 3 * inset)\n                continue;\n            lines.push(new Assembly({ geometry: replicad.draw([x, y0 + inset]).lineTo([x, y1 - inset]).done() }));\n        }\n    }\n    if (!lines.length)\n        throw new Error(\"The bend line doesn't cross the artwork\");\n    return new Assembly({ geometry: lines });\n}\n"
+                },
+                {
+                  "atomType": "Text",
+                  "x": 0.2946,
+                  "y": 0.6,
+                  "uniqueID": "id-1909",
+                  "ioValues": [
+                    {
+                      "name": "Font Size",
+                      "ioValue": 0.18
+                    },
+                    {
+                      "name": "Text",
+                      "ioValue": "BEND UP 45°",
+                      "currentEquation": "BEND UP 45°"
+                    },
+                    {
+                      "name": "Font Family",
+                      "ioValue": "ROBOTO",
+                      "currentEquation": "ROBOTO"
+                    }
+                  ],
+                  "fontFamily": "ROBOTO",
+                  "selectedFontIndex": 0
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.4659,
+                  "y": 0.6,
+                  "uniqueID": "id-1914",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.6373,
+                  "y": 0.6,
+                  "uniqueID": "id-1920",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -1.8608453133072917,
+                      "currentEquation": "Line_X-0.15"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1.2
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.8086,
+                  "y": 0.5,
+                  "uniqueID": "id-1926",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Equation",
+                  "x": 0.1232,
+                  "y": 0.6,
+                  "uniqueID": "id-1938",
+                  "name": "'BEND UP ' + Angle + '°'",
+                  "currentEquation": "'BEND UP ' + Angle + '°'"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "art",
+                  "ap1ID": "id-1888",
+                  "ap2ID": "id-1897"
+                },
+                {
+                  "ap2Name": "x",
+                  "ap1ID": "id-1891",
+                  "ap2ID": "id-1897"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-1897",
+                  "ap2ID": "id-1926"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-1909",
+                  "ap2ID": "id-1914"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-1914",
+                  "ap2ID": "id-1920"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-1920",
+                  "ap2ID": "id-1926"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-1926",
+                  "ap2ID": "id-1886"
+                },
+                {
+                  "ap2Name": "Text",
+                  "ap1ID": "id-1938",
+                  "ap2ID": "id-1909"
+                }
+              ],
+              "fileTypeVersion": 1.1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.4231,
+              "y": 0.7848,
+              "uniqueID": "id-1942",
+              "name": "Right Bend",
+              "ioValues": [
+                {
+                  "name": "Art",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Line_X",
+                  "ioValue": 1.7501152214322917,
+                  "currentEquation": "Bend_At+Right_Angle*3.14159265/360*(Inside_Radius+K_Factor*Thickness)"
+                },
+                {
+                  "name": "Angle",
+                  "ioValue": 85
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-1944",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0165,
+                  "y": 0.0997,
+                  "uniqueID": "id-1946",
+                  "name": "Art",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0165,
+                  "y": 0.1595,
+                  "uniqueID": "id-1949",
+                  "name": "Line_X",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0165,
+                  "y": 0.2193,
+                  "uniqueID": "id-1952",
+                  "name": "Angle",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.6373,
+                  "y": 0.4,
+                  "uniqueID": "id-1955",
+                  "ioValues": [
+                    {
+                      "name": "art",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x",
+                      "ioValue": 1.7501152214322917
+                    },
+                    {
+                      "name": "inset",
+                      "ioValue": 0.02
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "/** A bend line: a single stroke on each place the artwork has material at x. */\nfunction run(\n  art: Assembly | undefined = undefined, // flat artwork with its holes\n  x: number = 1.7, // where the bend line sits\n  inset: number = 0.02, // gap between the line's ends and the cut edge\n): Assembly {\n  if (!art) throw new Error(\"Connect the artwork\");\n  const leaves = (a: any): any[] => Array.isArray(a.geometry) ? a.geometry.flatMap(leaves) : [a.geometry];\n  const shapes = (s: any): any[] => s && s.blueprints && !(s instanceof replicad.CompoundBlueprint) ? s.blueprints.flatMap(shapes) : s ? [s] : [];\n  const e = 0.0005;\n  const probe = replicad.draw([x - e, -30]).lineTo([x + e, -30]).lineTo([x + e, 30]).lineTo([x - e, 30]).close();\n  const lines: any[] = [];\n  for (const d of leaves(art)) {\n    for (const s of shapes((d.intersect(probe) as any).innerShape)) {\n      const [[, y0], [, y1]] = s.boundingBox.bounds;\n      console.log(\"line at x \" + x.toFixed(4) + \" from y \" + y0.toFixed(3) + \" to \" + y1.toFixed(3));\n      if (y1 - y0 < 3 * inset) continue;\n      lines.push(new Assembly({ geometry: replicad.draw([x, y0 + inset]).lineTo([x, y1 - inset]).done() }));\n    }\n  }\n  if (!lines.length) throw new Error(\"The bend line doesn't cross the artwork\");\n  return new Assembly({ geometry: lines });\n}\n",
+                  "compiledCode": "\"use strict\";\n/** A bend line: a single stroke on each place the artwork has material at x. */\nfunction run(art = undefined, // flat artwork with its holes\nx = 1.7, // where the bend line sits\ninset = 0.02) {\n    if (!art)\n        throw new Error(\"Connect the artwork\");\n    const leaves = (a) => Array.isArray(a.geometry) ? a.geometry.flatMap(leaves) : [a.geometry];\n    const shapes = (s) => s && s.blueprints && !(s instanceof replicad.CompoundBlueprint) ? s.blueprints.flatMap(shapes) : s ? [s] : [];\n    const e = 0.0005;\n    const probe = replicad.draw([x - e, -30]).lineTo([x + e, -30]).lineTo([x + e, 30]).lineTo([x - e, 30]).close();\n    const lines = [];\n    for (const d of leaves(art)) {\n        for (const s of shapes(d.intersect(probe).innerShape)) {\n            const [[, y0], [, y1]] = s.boundingBox.bounds;\n            console.log(\"line at x \" + x.toFixed(4) + \" from y \" + y0.toFixed(3) + \" to \" + y1.toFixed(3));\n            if (y1 - y0 < 3 * inset)\n                continue;\n            lines.push(new Assembly({ geometry: replicad.draw([x, y0 + inset]).lineTo([x, y1 - inset]).done() }));\n        }\n    }\n    if (!lines.length)\n        throw new Error(\"The bend line doesn't cross the artwork\");\n    return new Assembly({ geometry: lines });\n}\n"
+                },
+                {
+                  "atomType": "Equation",
+                  "x": 0.1232,
+                  "y": 0.6,
+                  "uniqueID": "id-1967",
+                  "name": "'BEND UP ' + Angle + '°'",
+                  "currentEquation": "'BEND UP ' + Angle + '°'"
+                },
+                {
+                  "atomType": "Text",
+                  "x": 0.2946,
+                  "y": 0.6,
+                  "uniqueID": "id-1971",
+                  "ioValues": [
+                    {
+                      "name": "Font Size",
+                      "ioValue": 0.18
+                    },
+                    {
+                      "name": "Text",
+                      "ioValue": "BEND UP 85°",
+                      "currentEquation": "Lorem Ipsum"
+                    },
+                    {
+                      "name": "Font Family",
+                      "ioValue": "ROBOTO",
+                      "currentEquation": "ROBOTO"
+                    }
+                  ],
+                  "fontFamily": "ROBOTO",
+                  "selectedFontIndex": 0
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.4659,
+                  "y": 0.6,
+                  "uniqueID": "id-1976",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.6373,
+                  "y": 0.6,
+                  "uniqueID": "id-1982",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 2.0301152214322915,
+                      "currentEquation": "Line_X+0.28"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1.2
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.8086,
+                  "y": 0.5,
+                  "uniqueID": "id-1988",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "art",
+                  "ap1ID": "id-1946",
+                  "ap2ID": "id-1955"
+                },
+                {
+                  "ap2Name": "x",
+                  "ap1ID": "id-1949",
+                  "ap2ID": "id-1955"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-1955",
+                  "ap2ID": "id-1988"
+                },
+                {
+                  "ap2Name": "Text",
+                  "ap1ID": "id-1967",
+                  "ap2ID": "id-1971"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-1971",
+                  "ap2ID": "id-1976"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-1976",
+                  "ap2ID": "id-1982"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-1982",
+                  "ap2ID": "id-1988"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-1988",
+                  "ap2ID": "id-1944"
+                }
+              ],
+              "fileTypeVersion": 1.1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.7016,
+              "y": 0.6848,
+              "uniqueID": "id-1994",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-1721",
+              "ap2ID": "id-1761"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-1724",
+              "ap2ID": "id-1761"
+            },
+            {
+              "ap2Name": "Angle",
+              "ap1ID": "id-1730",
+              "ap2ID": "id-1884"
+            },
+            {
+              "ap2Name": "Angle",
+              "ap1ID": "id-1733",
+              "ap2ID": "id-1942"
+            },
+            {
+              "ap2Name": "Art",
+              "ap1ID": "id-1761",
+              "ap2ID": "id-1884"
+            },
+            {
+              "ap2Name": "Art",
+              "ap1ID": "id-1761",
+              "ap2ID": "id-1942"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-1761",
+              "ap2ID": "id-1994"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-1884",
+              "ap2ID": "id-1994"
+            },
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-1942",
+              "ap2ID": "id-1994"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-1994",
+              "ap2ID": "id-1719"
+            }
+          ],
+          "fileTypeVersion": 1.1
+        },
+        {
+          "atomType": "Export",
+          "x": 0.5208,
+          "y": 0.7704,
+          "uniqueID": "id-2001",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "File Type",
+              "ioValue": "SVG",
+              "currentEquation": "SVG"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.002
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "Roch flat pattern",
+              "currentEquation": "Roch flat pattern"
+            }
+          ],
+          "type": "SVG",
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "Roch flat pattern"
         },
         {
           "atomType": "Output",
@@ -1640,11 +2369,15 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.6313,
-          "y": 0.518,
+          "x": 0.6376,
+          "y": 0.5385,
           "uniqueID": "id-428",
           "name": "Bent Plate",
           "ioValues": [
+            {
+              "name": "Angle_1",
+              "ioValue": 85
+            },
             {
               "name": "Flat",
               "ioValue": "__GEOMETRY_INPUT__"
@@ -1655,8 +2388,7 @@
             },
             {
               "name": "Angle",
-              "ioValue": 45,
-              "currentEquation": "45"
+              "ioValue": 45
             },
             {
               "name": "Inside_Radius",
@@ -1665,19 +2397,14 @@
             {
               "name": "Thickness",
               "ioValue": 0.125
-            },
-            {
-              "name": "Angle_1",
-              "ioValue": 85,
-              "currentEquation": "85"
             }
           ],
           "topLevel": false,
           "allAtoms": [
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.4261,
+              "x": 0.0165,
+              "y": 0.0997,
               "uniqueID": "id-1154",
               "name": "Angle_1",
               "type": "number",
@@ -1697,8 +2424,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0165,
+              "y": 0.1595,
               "uniqueID": "id-430",
               "name": "Flat",
               "type": "geometry",
@@ -1706,8 +2433,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0165,
+              "y": 0.2193,
               "uniqueID": "id-431",
               "name": "Bend_At",
               "type": "number",
@@ -1715,8 +2442,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.219,
+              "x": 0.0165,
+              "y": 0.2792,
               "uniqueID": "id-432",
               "name": "Angle",
               "type": "number",
@@ -1724,8 +2451,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2983,
+              "x": 0.0165,
+              "y": 0.339,
               "uniqueID": "id-433",
               "name": "Inside_Radius",
               "type": "number",
@@ -1733,8 +2460,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.3622,
+              "x": 0.0165,
+              "y": 0.3988,
               "uniqueID": "id-434",
               "name": "Thickness",
               "type": "number",
@@ -1772,8 +2499,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0165,
+                  "y": 0.0997,
                   "uniqueID": "id-437",
                   "name": "Flat",
                   "type": "geometry",
@@ -1781,8 +2508,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0165,
+                  "y": 0.1595,
                   "uniqueID": "id-438",
                   "name": "Bend_At",
                   "type": "number",
@@ -1935,8 +2662,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0165,
+                  "y": 0.0997,
                   "uniqueID": "id-445",
                   "name": "Flat",
                   "type": "geometry",
@@ -1944,8 +2671,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0165,
+                  "y": 0.1595,
                   "uniqueID": "id-446",
                   "name": "Bend_At",
                   "type": "number",
@@ -1953,8 +2680,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2344,
+                  "x": 0.0165,
+                  "y": 0.2193,
                   "uniqueID": "id-447",
                   "name": "Angle",
                   "type": "number",
@@ -1962,8 +2689,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2983,
+                  "x": 0.0165,
+                  "y": 0.2792,
                   "uniqueID": "id-448",
                   "name": "Inside_Radius",
                   "type": "number",
@@ -1971,8 +2698,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.3622,
+                  "x": 0.0165,
+                  "y": 0.339,
                   "uniqueID": "id-449",
                   "name": "Thickness",
                   "type": "number",
@@ -2010,8 +2737,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.1065,
+                      "x": 0.0165,
+                      "y": 0.0997,
                       "uniqueID": "id-452",
                       "name": "Flat",
                       "type": "geometry",
@@ -2019,8 +2746,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.1705,
+                      "x": 0.0165,
+                      "y": 0.1595,
                       "uniqueID": "id-453",
                       "name": "Bend_At",
                       "type": "number",
@@ -2368,8 +3095,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0165,
+                  "y": 0.0997,
                   "uniqueID": "id-465",
                   "name": "Flat",
                   "type": "geometry",
@@ -2377,8 +3104,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0165,
+                  "y": 0.1595,
                   "uniqueID": "id-466",
                   "name": "Bend_At",
                   "type": "number",
@@ -2386,8 +3113,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2344,
+                  "x": 0.0165,
+                  "y": 0.2193,
                   "uniqueID": "id-467",
                   "name": "Angle",
                   "type": "number",
@@ -2395,8 +3122,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2983,
+                  "x": 0.0165,
+                  "y": 0.2792,
                   "uniqueID": "id-468",
                   "name": "Inside_Radius",
                   "type": "number",
@@ -2404,8 +3131,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.3622,
+                  "x": 0.0165,
+                  "y": 0.339,
                   "uniqueID": "id-469",
                   "name": "Thickness",
                   "type": "number",
@@ -2443,8 +3170,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.1065,
+                      "x": 0.0165,
+                      "y": 0.0997,
                       "uniqueID": "id-472",
                       "name": "Flat",
                       "type": "geometry",
@@ -2452,8 +3179,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.1705,
+                      "x": 0.0165,
+                      "y": 0.1595,
                       "uniqueID": "id-473",
                       "name": "Bend_At",
                       "type": "number",
@@ -2906,6 +3633,16 @@
         },
         {
           "ap2Name": "geometry",
+          "ap1ID": "id-1717",
+          "ap2ID": "id-2001"
+        },
+        {
+          "ap2Name": "Outline",
+          "ap1ID": "id-407",
+          "ap2ID": "id-1717"
+        },
+        {
+          "ap2Name": "geometry",
           "ap1ID": "id-407",
           "ap2ID": "id-409"
         },
@@ -2913,6 +3650,11 @@
           "ap2Name": "retain",
           "ap1ID": "id-409",
           "ap2ID": "id-419"
+        },
+        {
+          "ap2Name": "Holes",
+          "ap1ID": "id-413",
+          "ap2ID": "id-1717"
         },
         {
           "ap2Name": "geometry",
@@ -2954,8 +3696,8 @@
           "atomType": "PickParts",
           "x": 0.27,
           "y": 0.2,
-          "uniqueID": "id-1170",
-          "name": "Pick Aluminum",
+          "uniqueID": "id-1599",
+          "name": "Pick Roch",
           "ioValues": [
             {
               "name": "geometry",
@@ -2963,13 +3705,20 @@
             }
           ],
           "madeBy": "Print",
-          "material": "Aluminum"
+          "material": null,
+          "added": [
+            {
+              "name": "Roch",
+              "madeBy": "Print",
+              "material": "Aluminum"
+            }
+          ]
         },
         {
           "atomType": "Export",
-          "x": 0.454,
-          "y": 0.2086,
-          "uniqueID": "id-1173",
+          "x": 0.45,
+          "y": 0.2,
+          "uniqueID": "id-1602",
           "ioValues": [
             {
               "name": "geometry",
@@ -2990,14 +3739,14 @@
             },
             {
               "name": "Part Name",
-              "ioValue": "Aluminum parts",
-              "currentEquation": "Aluminum parts"
+              "ioValue": "Roch",
+              "currentEquation": "Roch"
             }
           ],
           "type": null,
           "resolution": 96,
           "importIndex": 0,
-          "partName": "Aluminum parts"
+          "partName": "Roch"
         },
         {
           "atomType": "FinishedDesign",
@@ -3010,13 +3759,13 @@
       "allConnectors": [
         {
           "ap2Name": "geometry",
-          "ap1ID": "id-1170",
-          "ap2ID": "id-1173"
+          "ap1ID": "id-1599",
+          "ap2ID": "id-1602"
         },
         {
           "ap2Name": "geometry",
           "ap1ID": "id-425",
-          "ap2ID": "id-1170"
+          "ap2ID": "id-1599"
         }
       ],
       "fileTypeVersion": 1.1,
@@ -3024,12 +3773,16 @@
       "chains": [
         {
           "madeBy": "Print",
-          "material": "Aluminum",
+          "part": {
+            "name": "Roch",
+            "madeBy": "Print",
+            "material": "Aluminum"
+          },
           "atoms": [
-            "id-1170",
-            "id-1173"
+            "id-1599",
+            "id-1602"
           ],
-          "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-1170\",\"name\":\"Pick Aluminum\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Print\",\"material\":\"Aluminum\"},[\"id-1173\"],[\"id-425\"]],[{\"atomType\":\"Export\",\"uniqueID\":\"id-1173\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"File Type\",\"ioValue\":\"STEP\",\"currentEquation\":\"STEP\"},{\"name\":\"Resolution (dpi)\",\"ioValue\":96},{\"name\":\"STL Tolerance\",\"ioValue\":0.002},{\"name\":\"Part Name\",\"ioValue\":\"Aluminum parts\",\"currentEquation\":\"Aluminum parts\"}],\"type\":null,\"resolution\":96,\"importIndex\":0,\"partName\":\"Aluminum parts\"},[],[\"id-1170\"]]]"
+          "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-1599\",\"name\":\"Pick Roch\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Print\",\"material\":null,\"added\":[{\"name\":\"Roch\",\"madeBy\":\"Print\",\"material\":\"Aluminum\"}]},[\"id-1602\"],[\"id-425\"]],[{\"atomType\":\"Export\",\"uniqueID\":\"id-1602\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"File Type\",\"ioValue\":\"STEP\",\"currentEquation\":\"STEP\"},{\"name\":\"Resolution (dpi)\",\"ioValue\":96},{\"name\":\"STL Tolerance\",\"ioValue\":0.002},{\"name\":\"Part Name\",\"ioValue\":\"Roch\",\"currentEquation\":\"Roch\"}],\"type\":null,\"resolution\":96,\"importIndex\":0,\"partName\":\"Roch\"},[],[\"id-1599\"]]]"
         }
       ]
     },
