@@ -2250,8 +2250,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.5208,
-          "y": 0.7704,
+          "x": 0.5349,
+          "y": 0.7853,
           "uniqueID": "id-2001",
           "ioValues": [
             {
@@ -2260,8 +2260,8 @@
             },
             {
               "name": "File Type",
-              "ioValue": "SVG",
-              "currentEquation": "SVG"
+              "ioValue": "STEP",
+              "currentEquation": "STEP"
             },
             {
               "name": "Resolution (dpi)",
@@ -2277,7 +2277,7 @@
               "currentEquation": "Roch flat pattern"
             }
           ],
-          "type": "SVG",
+          "type": "STEP",
           "resolution": 96,
           "importIndex": 0,
           "partName": "Roch flat pattern"
